@@ -1,0 +1,112 @@
+---
+title: "STA102-2 — R Programming"
+subtitle: "Lab Assignment 1 — R as a Calculator"
+author: "Register No.: 2640227"
+date: "05-Nov-2026"
+output:
+  word_document:
+    toc: false
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, comment = NA)
+```
+
+## Introduction
+
+R starts as a console calculator: operators, parentheses, and assignment. This lab evaluates the given expressions, assigns `m` and `n`, walks a short average-and-root pipeline, overwrites an object, and stores a researcher's student fields with `class()` / `typeof()`.
+
+## Objectives
+
+1. Evaluate five arithmetic expressions with correct operator precedence.
+2. Assign scalars and print sum, difference, product, and quotient.
+3. Compute the square root of half the average of five numbers, step by step.
+4. Create an object from powers and overwrite it by division.
+5. Store age, name, marks, attendance, and subjects, then report type with `class()` and `typeof()`.
+
+## Results and analysis
+
+### 1. R as a calculator
+
+```{r q1}
+cat("1.1 :", sqrt((89 - 3)^4) + 12, "\n")
+cat("1.2 :", 10^2 + (3 * 60) / 8 - 3, "\n")
+cat("1.3 :", (5^3 * (6 - 2)) / (61 - 3 + 4), "\n")
+cat("1.4 :", 22 + 1 - 4 + 64 - 22.25 * 14, "\n")
+cat("1.5 :", ((0.44 * (1 - 0.44)) / 34)^(1 / 2), "\n")
+```
+
+Expression 1.1 nests a power under a square root before adding 12. Expression 1.4 shows multiplication binding before the chain of additions, so the large product pulls the total negative. Expression 1.5 is a standard error-style square root of a proportion over `n`.
+
+### 2. Sum, difference, product, quotient
+
+```{r q2}
+m <- 5
+n <- 7
+cat("m =", m, ", n =", n, "\n")
+cat("Sum        :", m + n, "\n")
+cat("Difference :", m - n, "\n")
+cat("Product    :", m * n, "\n")
+cat("Quotient   :", m / n, "\n")
+```
+
+Integer assignment still yields numeric division for the quotient (`5/7`), which is the usual R behaviour for `/`.
+
+### 3. Square root of half the average
+
+```{r q3}
+vals <- c(25.2, 15, 16.44, 15.3, 18.6)
+cat("Values :")
+print(vals)
+avg <- mean(vals)
+cat("Step 1 — average           :", avg, "\n")
+half_avg <- avg / 2
+cat("Step 2 — half of average   :", half_avg, "\n")
+root <- sqrt(half_avg)
+cat("Step 3 — square root       :", root, "\n")
+```
+
+Breaking the pipeline into named steps keeps the intermediate average and half-average visible for the report and for viva.
+
+### 4. Create and overwrite an object
+
+```{r q4}
+obj <- 3^2 * 4^(1 / 8)
+cat("(a) 3^2 * 4^(1/8) :", obj, "\n")
+obj <- obj / 2.33
+cat("(b) overwritten / 2.33 :", obj, "\n")
+```
+
+Reusing the same name replaces the earlier value; only the divided result remains after step (b).
+
+### 5. Student survey variables and types
+
+```{r q5}
+age <- 19L
+name <- "Ananya"
+exam_marks <- c(78, 85, 72)
+attendance <- TRUE
+subjects <- c("Statistics", "Mathematics", "Computer Science")
+
+vars <- list(
+  age = age,
+  name = name,
+  exam_marks = exam_marks,
+  attendance = attendance,
+  subjects = subjects
+)
+
+for (label in names(vars)) {
+  v <- vars[[label]]
+  cat(label, ":\n")
+  print(v)
+  cat("  class  :", class(v), "\n")
+  cat("  typeof :", typeof(v), "\n\n")
+}
+```
+
+`age` as integer (`19L`) shows `typeof` integer while marks stay double; character vectors hold name and subjects; attendance is logical. `class()` and `typeof()` answer the same storage question from two angles.
+
+## Conclusion
+
+R evaluates nested powers, roots, and mixed arithmetic with the usual precedence rules, stores results in assignable objects that can be overwritten, and labels survey fields by storage mode. The same calculator habits — clear parentheses, named steps, and type checks — carry into later labs on vectors and structures.

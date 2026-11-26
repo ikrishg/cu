@@ -21,3 +21,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Classroom upload copies (named RegNo_LabN.*)
+sta102-2/temp/
