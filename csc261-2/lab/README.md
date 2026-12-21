@@ -24,4 +24,16 @@ These labs share one domain: **library management system** — adding new books 
 |---|-------|------|
 | 1 | Library batch desk (loops + jump statements) | [library_batch.py](library_batch.py) |
 
+## Lab 4
+
+| # | Topic | File |
+|---|-------|------|
+| 1 | Library catalogue (lists, indexing, slicing, methods) | [library_catalogue.py](library_catalogue.py) |
+
+## Lab 5
+
+| # | Topic | File |
+|---|-------|------|
+| 1 | Library archive (tuples, packing, immutability) | [library_archive.py](library_archive.py) |
+
 [← Back to CSC261-2](../README.md)
