@@ -8,9 +8,10 @@
 - Course C stays single `.c` files (no custom headers unless the brief requires them)
 - Full voice and craft guides live in [docs/](docs/) (`coding.md`, `writing.md`); follow those when matching his style
 - Strip useless comments and keep coursework code unslopped so it reads like his own submission
-- Prefer clang over gcc when compiling C for runs and submission screenshots
+- Prefer clang over gcc when compiling C; render submission screenshots as programmatic Ghostty-style terminals
 - Lab programs should feel like usable apps, not labeled task dumps (`=== TASK N ===`)
-- CSC201-2 mechanism labs stay domain-neutral unless the user asks for a theme
+- CSC201-2 labs use the Nexus blockchain-exchange domain, with each lab merged into one menu program
+- Lab manuals should use very detailed algorithms rather than diagrams
 
 ## Learned Workspace Facts
 
@@ -20,9 +21,9 @@
 - CSC101-1 `lab/` programs share a wildlife census and conservation domain
 - CSC101-1 `project/` is the Kwish Swiss Bank group project
 - CSC101-1 `flowcharts/` stores algorithm flowchart WebPs
-- CSC201-2 is Data Structures (structures, arrays, strings with functions and pointers); `assignments/` keep the wildlife census theme; `lab/` holds flat `.c` menu programs (arrays, search/sort, linked lists)
+- CSC201-2 is Data Structures (structures, arrays, strings with functions and pointers); `assignments/` keep the wildlife census theme; `lab/` holds one Nexus exchange menu program per lab (trade tape, token prices, blockchain, chain rollback, balance stack, mempool)
 - CSC261-2 is Python Programming with `lab/` (library fines domain) and `practice/`
-- `docs/` captures coding and writing style from `cu`, GitHub `ikrishg`, and his blog/site
+- `docs/` captures coding and writing style from `cu`, GitHub `ikrishg`, and his blog/site; `docs/render_ghostty_terminal.py` renders Ghostty-style console screenshots
 - Repo publishes as a Jekyll GitHub Pages site (`jekyll-theme-primer`, `ikrishg.github.io/cu`); keep coursework PDFs/docx/xlsx viewable
 - License is Creative Commons Attribution 4.0 (CC BY 4.0)
 - CSC161-1 compressed WebP assets live under `csc161-1/assets/`
