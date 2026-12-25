@@ -13,7 +13,7 @@ Concept maps and written Unit 1 answers.
 
 | # | Topic | File |
 |---|-------|------|
-| 1 | Unit 1 answers | [2026-11-02-unit1.docx](2026-11-02-unit1.docx) · [md](2026-11-02-unit1.md) |
+| 1 | Unit 1 answers | [2026-11-02-unit1.docx](2026-11-02-unit1.docx) |
 
 [← Back to CSC202-2](../README.md)
 

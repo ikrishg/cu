@@ -1,4 +1,4 @@
-# CSC202-2 - Computer Systems
+# CSC202-2 - Operating Systems
 
 Diagrams and notes for computer architecture and operating systems: how a machine layers CPU, memory, storage, and I/O, and how desktop, mobile, server, and embedded OS families fit that picture.
 
