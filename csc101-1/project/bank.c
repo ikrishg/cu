@@ -5,10 +5,10 @@
  * =============================================================
  *
  *  Made by:
- *    2640227   Krish Gupta
- *    2640218   Hardik Tiwari
- *    2640222   Jangham Raja Shivaji
- *    2640219   Ihsan Karayath
+ *    Krish Gupta
+ *    Hardik Tiwari
+ *    Jangham Raja Shivaji
+ *    Ihsan Karayath
  *
  * =============================================================
  *  Modules
@@ -56,10 +56,10 @@ void print_banner(void)
     printf("  |      K W I S H   S W I S S   B A N K       |\n");
     printf("  |       Your Trusted Financial Partner        |\n");
     printf("  +=============================================+\n");
-    printf("  |  2640227  Krish Gupta                       |\n");
-    printf("  |  2640218  Hardik Tiwari                     |\n");
-    printf("  |  2640222  Jangham Raja Shivaji              |\n");
-    printf("  |  2640219  Ihsan Karayath                    |\n");
+    printf("  |  Krish Gupta                                |\n");
+    printf("  |  Hardik Tiwari                              |\n");
+    printf("  |  Jangham Raja Shivaji                       |\n");
+    printf("  |  Ihsan Karayath                             |\n");
     printf("  +=============================================+\n");
 }
 

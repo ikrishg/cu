@@ -4,7 +4,7 @@ Python coursework for CSC261-2. Lab 1 drills types and operators, then a **libra
 
 | Folder | What |
 |--------|------|
-| [lab/](lab/) | Lab programs (data types and operators) |
+| [lab/](lab/) | Labs 1–5, on the library desk |
 | [practice/](practice/) | Short practice programs |
 
 [← Back to repo root](../README.md)
